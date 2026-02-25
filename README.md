@@ -4,13 +4,13 @@ KidLearn is a modern, interactive web application designed for kids to explore a
 
 ## 🚀 Live Demo
 
-[View Live Project](https://search-course.netlify.app/)
+[View Live Project](https://kidlearn-courses.netlify.app/)
 
 ## ✨ Features
 
 - **Interactive Hero Section**: Engaging search and quick stats.
 - **Age-Based Discovery**: Filter courses specifically designed for different age groups (1-20 years).
-- **Course Marketplace**: 
+- **Course Marketplace**:
   - **New Launches**: Stay updated with the latest educational content.
   - **Featured Courses**: Hand-picked quality courses.
   - **Webinars**: Real-time learning sessions starting within 24 hours.
@@ -34,17 +34,20 @@ KidLearn is a modern, interactive web application designed for kids to explore a
 ## 📦 Installation
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/your-username/kidlearn.git
    cd kidlearn
    ```
 
 2. **Install dependencies**:
+
    ```bash
    npm install
    ```
 
 3. **Start the development server**:
+
    ```bash
    npm run dev
    ```
