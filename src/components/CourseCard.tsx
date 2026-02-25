@@ -36,7 +36,7 @@ export default function CourseCard({
             Selling Fast
           </div>
         )}
-        <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
+        <div className="relative rounded-2xl overflow-hidden aspect-4/3">
           <img 
             src={image} 
             alt={title} 
@@ -70,7 +70,7 @@ export default function CourseCard({
           ))}
         </div>
         
-        <h3 className="font-bold text-gray-900 text-base leading-snug mb-3 line-clamp-2 group-hover:text-purple-700 transition-colors">
+        <h3 className="font-bold text-neutral-600 text-base leading-snug mb-3 line-clamp-2 group-hover:text-black transition-colors">
           {title}
         </h3>
         
@@ -100,7 +100,7 @@ export default function CourseCard({
               {price}
             </div>
           </div>
-          <button className="p-2 rounded-xl border border-gray-200 text-gray-600 hover:bg-purple-50 hover:text-purple-700 hover:border-purple-200 transition-colors group-hover:bg-purple-700 group-hover:text-white group-hover:border-purple-700">
+          <button className="p-2 rounded-xl border border-gray-200 text-gray-600 hover:bg-purple-500 hover:text-white hover:border-purple-200 transition-colors group-hover:bg-white group-hover:text-purple group-hover:border-purple-200">
             <ShoppingCart className="w-4 h-4" />
           </button>
         </div>

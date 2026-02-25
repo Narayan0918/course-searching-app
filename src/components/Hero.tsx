@@ -3,13 +3,13 @@ import { Search, Star, Users, Smile } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section className="relative bg-gradient-to-r from-purple-900 via-purple-800 to-purple-900 text-white py-24 px-8 overflow-hidden flex flex-col items-center text-center">
+    <section className="relative bg-linear-to-r from-purple-900 via-purple-800 to-purple-900 text-white py-24 px-8 overflow-hidden flex flex-col items-center text-center">
       {/* Decorative elements */}
       <div className="absolute top-10 left-10 w-32 h-32 bg-purple-500/20 rounded-full blur-3xl"></div>
       <div className="absolute bottom-10 right-10 w-48 h-48 bg-fuchsia-500/20 rounded-full blur-3xl"></div>
       
       {/* Floating Badges */}
-      <div className="absolute top-20 left-1/4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-3 flex items-center gap-3 shadow-xl transform -rotate-6 hidden lg:flex">
+      <div className="absolute top-16 left-1/4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-3 items-center gap-3 shadow-xl transform -rotate-6 hidden lg:flex">
         <div className="bg-purple-500 p-2 rounded-full">
           <Star className="w-5 h-5 text-white" />
         </div>
@@ -19,7 +19,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="absolute top-32 right-1/4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-3 flex items-center gap-3 shadow-xl transform rotate-3 hidden lg:flex">
+      <div className="absolute top-32 right-1/5 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-3 items-center gap-3 shadow-xl transform rotate-3 hidden lg:flex">
         <div className="bg-fuchsia-500 p-2 rounded-full">
           <Smile className="w-5 h-5 text-white" />
         </div>
@@ -29,7 +29,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="absolute bottom-20 left-1/3 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-3 flex items-center gap-3 shadow-xl transform rotate-6 hidden lg:flex">
+      <div className="absolute bottom-44 left-1/3 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-3 items-center gap-3 shadow-xl transform rotate-6 hidden lg:flex">
         <div className="bg-yellow-500 p-2 rounded-full">
           <Star className="w-5 h-5 text-white fill-white" />
         </div>
@@ -42,7 +42,7 @@ export default function Hero() {
       {/* Main Content */}
       <h1 className="text-5xl md:text-6xl font-bold mb-6 z-10 leading-tight">
         Learn a New Skill<br/>
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-yellow-500">
+        <span className="text-transparent bg-clip-text bg-linear-to-r from-yellow-300 to-yellow-500">
           Everyday, Anytime, and Anywhere.
         </span>
       </h1>
@@ -55,7 +55,7 @@ export default function Hero() {
             placeholder="What do you want to learn today?" 
             className="flex-1 bg-transparent border-none outline-none text-gray-800 px-4 py-3 text-lg placeholder:text-gray-400"
           />
-          <button className="bg-purple-700 text-white px-8 py-3 rounded-full font-medium hover:bg-purple-800 transition-colors shadow-md shadow-purple-700/30">
+          <button className="bg-purple-700 text-white px-8 py-3 rounded-full font-medium hover:bg-purple-800 transition-colors shadow-md shadow-purple-700/30 hover:cursor-pointer">
             Search
           </button>
         </div>

@@ -53,7 +53,3 @@ KidLearn is a modern, interactive web application designed for kids to explore a
    ```bash
    npm run build
    ```
-
-## 📄 License
-
-This project is licensed under the Apache-2.0 License.

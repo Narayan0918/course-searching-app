@@ -214,35 +214,35 @@ export default function App() {
         <div className="flex flex-wrap justify-center gap-8 mb-16 mt-10">
           <CategoryCard
             title="Coding"
-            icon="https://picsum.photos/seed/cat1/100/100"
+            icon="./images/coding.jpg"
             color="orange"
             active={activeCategory === "Coding"}
             onClick={() => setActiveCategory("Coding")}
           />
           <CategoryCard
             title="Public speaking"
-            icon="https://picsum.photos/seed/cat2/100/100"
+            icon="./images/public-speaking.jpg"
             color="teal"
             active={activeCategory === "Public speaking"}
             onClick={() => setActiveCategory("Public speaking")}
           />
           <CategoryCard
             title="Chess"
-            icon="https://picsum.photos/seed/cat3/100/100"
+            icon="./images/chess.jpg"
             color="gray"
             active={activeCategory === "Chess"}
             onClick={() => setActiveCategory("Chess")}
           />
           <CategoryCard
             title="Home work help"
-            icon="https://picsum.photos/seed/cat4/100/100"
+            icon="./images/study.jpg"
             color="blue"
             active={activeCategory === "Home work help"}
             onClick={() => setActiveCategory("Home work help")}
           />
           <CategoryCard
             title="App building"
-            icon="https://picsum.photos/seed/cat5/100/100"
+            icon="./images/app-building.jpg"
             color="red"
             active={activeCategory === "App building"}
             onClick={() => setActiveCategory("App building")}
