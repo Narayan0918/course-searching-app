@@ -1,20 +1,59 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# KidLearn - Educational Course Platform
 
-# Run and deploy your AI Studio app
+KidLearn is a modern, interactive web application designed for kids to explore and enroll in various educational courses. From robotics and coding to public speaking and chess, KidLearn provides a vibrant marketplace for learning new skills everyday, anytime, and anywhere.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/a13fa613-de15-48b8-a7bc-6d202706a55d
+[View Live Project](https://search-course.netlify.app/)
 
-## Run Locally
+## ✨ Features
 
-**Prerequisites:**  Node.js
+- **Interactive Hero Section**: Engaging search and quick stats.
+- **Age-Based Discovery**: Filter courses specifically designed for different age groups (1-20 years).
+- **Course Marketplace**: 
+  - **New Launches**: Stay updated with the latest educational content.
+  - **Featured Courses**: Hand-picked quality courses.
+  - **Webinars**: Real-time learning sessions starting within 24 hours.
+- **Smart Filtering**:
+  - **Category Filters**: Browse by Coding, Public Speaking, Chess, etc.
+  - **Time-Based Filters**: Find classes that fit your schedule (Morning, Afternoon, Evening, Late Evening).
+- **Teacher Profiles**: Learn from expert instructors with detailed qualifications.
+- **Interactive UI**:
+  - Smooth course carousels with navigation.
+  - Hover effects and animations for an engaging experience.
+  - Favourite/Wishlist functionality.
 
+## 🛠️ Tech Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Frontend**: [React 19](https://react.dev/)
+- **Styling**: [Tailwind CSS V4](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Animations**: [Motion](https://motion.dev/)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+
+## 📦 Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/your-username/kidlearn.git
+   cd kidlearn
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production**:
+   ```bash
+   npm run build
+   ```
+
+## 📄 License
+
+This project is licensed under the Apache-2.0 License.
